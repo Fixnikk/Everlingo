@@ -98,4 +98,5 @@ This project was written with [Claude](https://claude.ai) (Anthropic). It was te
 
 ## License
 
-[MIT](LICENSE)
+Free for personal and educational use. Commercial use requires a separate license — contact [@fixnikk].
+See [LICENSE](LICENSE) for details.
