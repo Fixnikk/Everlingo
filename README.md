@@ -1,4 +1,4 @@
-# JSON-Lingvo
+# Everylingvo
 
 [English](README.md) · [Русский](README.ru.md)
 
